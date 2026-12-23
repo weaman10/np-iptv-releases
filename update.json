@@ -1,9 +1,9 @@
 {
-  "versionCode": 283,
-  "versionName": "1.9.3",
-  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v1.9.3/np-iptv-1.9.3.apk",
-  "sha256": "c362cee70d855e9f2422851339cfdd8ce5d50c9b9fe4c004c85a814e4cfcd85f",
-  "size": 1426015,
-  "notes": "Vad är nytt i 1.9.3\n\n- Samma kanalmeny överallt: håll OK eller tryck MENU på en kanal i Live-TV, Sport guide, Sök, Favoriter och Kanaltest.\n- Nytt: \"Testa kanalen\" testar en enskild kanal och visar resultatet direkt.\n- CH+ och CH- hoppar en hel sida i listorna.\n- Markeringen hoppar inte längre bort till menyn när du bläddrar i långa listor.\n- Håll OK på en film eller serie i Sök och Favoriter öppnar den.\n- Kanaltestet kallar inte längre krypterade strömmar eller långa spellistor för trasiga.\n- Kanalnamn som \"Ligue 1 Marseille\" tolkas inte längre som ett datum, så fler kanaler hittas till matcherna.",
+  "versionCode": 284,
+  "versionName": "1.9.4",
+  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v1.9.4/np-iptv-1.9.4.apk",
+  "sha256": "c672f95eac660d8242c1c7eec78d7290026c3f75b95b59ecdbfc3d37d65c4740",
+  "size": 1425297,
+  "notes": "Naturligare navigering i hela appen\n• Ett tryck på BACK tar dig ur kanalen, tillbaka till samma kanal i samma mapp\n• OK eller HÖGER på en mapp går direkt in till kanalerna, filmerna eller serierna\n• VÄNSTER eller BACK går till mappen, sedan till menyn, sedan till Hem\n• Menyn visar namnen när du går in i den och minns var du var i varje avsnitt\n• Sport guide börjar på din valda sport, Sök börjar i sökfältet\n\nEnklare inställningar\n• Sju korta flikar i stället för en lång sida\n• Hela raden är knapp, och nuvarande värde syns till höger",
   "mandatory": false
 }
