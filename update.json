@@ -1,9 +1,9 @@
 {
-  "versionCode": 281,
-  "versionName": "1.9.1",
-  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v1.9.1/np-iptv-1.9.1.apk",
-  "sha256": "13d09b45b20ce9ff5cc781a4ba72acb770c7d67b0baad50d48938c6125e19b39",
-  "size": 1411579,
-  "notes": "Vad är nytt i 1.9.1\n\n- Sökningen är omgjord överallt: ord i valfri ordning, å/ä/ö och bindestreck spelar ingen roll. Finns inget i vald kategori visas träffar från övriga.\n- Live-TV har fått ett eget sökfält.\n- Sportguiden hittar rätt kanal mycket oftare, går snabbare och visar varför en kanal föreslås. Fler sporter visas från början.\n- Kanaltestet kontrollerar att det verkligen kommer bild, följer hur många strömmar kontot tillåter och pausar medan du tittar.\n- Tablån i Live-TV följer klockan och hela kanalnamnet syns.\n- Svenska grupper ligger först i gruppvalen.\n- Många rättningar: säsonger i M3U-listor, borttagning av källa, pausad film med mera.",
+  "versionCode": 282,
+  "versionName": "1.9.2",
+  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v1.9.2/np-iptv-1.9.2.apk",
+  "sha256": "f1ff316b8cdf100a7aba45d0f893925964809701e4c76b9b618a9158bb5c0211",
+  "size": 1417468,
+  "notes": "Vad är nytt i 1.9.2\n\n- Sportguiden hittar nu även utländska kanaler: dolda tv-tablåer från upp till 18 länder jämförs med matcherna i bakgrunden. Sverige, England och USA hämtas först.\n- tvmatchen.nu bestämmer fortfarande vilka matcher som visas.\n- Nytt: \"Lägg till kanal…\" när du öppnar en match. Din egen kanal hamnar överst och kan tas bort.\n- Amerikanska kanaler med landskod i namnet (US: ESPN) matchas nu.\n- Magasinsprogram räknas inte längre som match.\n- Vissa EPG-länkar som tidigare inte gick att läsa fungerar nu.",
   "mandatory": false
 }
