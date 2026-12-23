@@ -1,9 +1,9 @@
 {
-  "versionCode": 280,
-  "versionName": "1.9.0",
-  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v1.9.0/np-iptv-1.9.0.apk",
-  "sha256": "1252876626c124a29529046f46695bbc8a52d21084ed446d850068d7c08f7c03",
-  "size": 1396213,
-  "notes": "Vad är nytt i 1.9.0\n\n- Lång förbuffring till disk fungerar nu även mot servrar som bara tillåter en anslutning: appen försöker igen i stället för att ge upp.\n- En full diskcache med gamla filmer begränsar inte längre förbuffringen.\n- Övergången från disk tillbaka till nätet tål att servern tillfälligt säger nej, utan att filmen startas om.\n- Statistiken visar hur mycket som faktiskt ligger på disk framför spelpositionen.",
+  "versionCode": 281,
+  "versionName": "1.9.1",
+  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v1.9.1/np-iptv-1.9.1.apk",
+  "sha256": "13d09b45b20ce9ff5cc781a4ba72acb770c7d67b0baad50d48938c6125e19b39",
+  "size": 1411579,
+  "notes": "Vad är nytt i 1.9.1\n\n- Sökningen är omgjord överallt: ord i valfri ordning, å/ä/ö och bindestreck spelar ingen roll. Finns inget i vald kategori visas träffar från övriga.\n- Live-TV har fått ett eget sökfält.\n- Sportguiden hittar rätt kanal mycket oftare, går snabbare och visar varför en kanal föreslås. Fler sporter visas från början.\n- Kanaltestet kontrollerar att det verkligen kommer bild, följer hur många strömmar kontot tillåter och pausar medan du tittar.\n- Tablån i Live-TV följer klockan och hela kanalnamnet syns.\n- Svenska grupper ligger först i gruppvalen.\n- Många rättningar: säsonger i M3U-listor, borttagning av källa, pausad film med mera.",
   "mandatory": false
 }
