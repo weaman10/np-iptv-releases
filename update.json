@@ -1,9 +1,9 @@
 {
-  "versionCode": 292,
-  "versionName": "2.2.0",
-  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.2.0/np-iptv-2.2.0.apk",
-  "sha256": "5061c5077d5dd6d49830d938045c689d4567b534f0808cf6de0473bf96e06754",
-  "size": 1478384,
-  "notes": "Kanallistan städas automatiskt: |SE|, VIP och RAW tas bort ur namnen\nDubbletter i samma grupp, rubriker och trasiga kanaler döljs\nLogotyp och tablå fylls i från samma kanal eller programguiden\nStäng av i Inställningar, Källa",
+  "versionCode": 293,
+  "versionName": "2.3.0",
+  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.3.0/np-iptv-2.3.0.apk",
+  "sha256": "dec75080fab82731e28d27e5129f7f8b9e6f2b9d68683539bcb171d6720901f2",
+  "size": 1481188,
+  "notes": "Sportguiden: mindre fördröjning, spelaren tar snabbaste strömmen och kör mjukt ikapp\nJämför fördröjning: se vilken kanal som ligger närmast direkt\nSpelaren visar hur långt efter sändaren du är när strömmen har klocka\nSportguiden visar städade kanalnamn",
   "mandatory": false
 }
