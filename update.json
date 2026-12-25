@@ -1,9 +1,9 @@
 {
-  "versionCode": 284,
-  "versionName": "1.9.4",
-  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v1.9.4/np-iptv-1.9.4.apk",
-  "sha256": "c672f95eac660d8242c1c7eec78d7290026c3f75b95b59ecdbfc3d37d65c4740",
-  "size": 1425297,
-  "notes": "Naturligare navigering i hela appen\n• Ett tryck på BACK tar dig ur kanalen, tillbaka till samma kanal i samma mapp\n• OK eller HÖGER på en mapp går direkt in till kanalerna, filmerna eller serierna\n• VÄNSTER eller BACK går till mappen, sedan till menyn, sedan till Hem\n• Menyn visar namnen när du går in i den och minns var du var i varje avsnitt\n• Sport guide börjar på din valda sport, Sök börjar i sökfältet\n\nEnklare inställningar\n• Sju korta flikar i stället för en lång sida\n• Hela raden är knapp, och nuvarande värde syns till höger",
+  "versionCode": 287,
+  "versionName": "1.9.7",
+  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v1.9.7/np-iptv-1.9.7.apk",
+  "sha256": "345d3daa6b5f665c7d7136153adcd2b80ec6aee3a3b6774a1cdd74c687392992",
+  "size": 1437906,
+  "notes": "Sortera filmer och serier på betyg eller släppår\nVälj land (SE, UK, Norden med flera)\nNya, tydliga laddningsanimationer i hela appen\nLättare att navigera i sportguiden\nMinispelaren går att stänga med fjärrkontrollen\nHittade sportkanaler finns kvar efter omstart",
   "mandatory": false
 }
