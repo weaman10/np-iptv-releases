@@ -1,9 +1,9 @@
 {
-  "versionCode": 295,
-  "versionName": "2.4.1",
-  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.4.1/np-iptv-2.4.1.apk",
-  "sha256": "9a4580b555290be6a55859cbbe58f89185207e13395d8d964df3dcead7df17e1",
-  "size": 1487601,
-  "notes": "Felrapporten har bara en Stäng-knapp.",
+  "versionCode": 296,
+  "versionName": "2.5.0",
+  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.5.0/np-iptv-2.5.0.apk",
+  "sha256": "8b6d5c67945a187f787e224f0a22903bf38112a85d8df2c648e22c1c85ccc636",
+  "size": 1492515,
+  "notes": "Hela appen är genomgången.\n• Sex nya färgteman som syns överallt, även i rutorna\n• Tydligare markering: ram betyder alltid att du står där\n• Favoriter, Fortsätt titta och senaste kanaler sparas per källa\n• Städningen slår inte längre ihop kanaler från olika länder\n• Spelaren: paus, återanslutning och val av ljud och text fungerar bättre\n• Sportguiden: färre felträffar mellan sporter och länder\n• Kanaltestet kan avbrytas och släpper kontots strömmar direkt\n• Barnlåset kräver PIN även för att stängas av\n• Att ta bort en källa måste bekräftas\n• Tangentbordet täcker inte längre rutorna, och många texter är rättade",
   "mandatory": false
 }
