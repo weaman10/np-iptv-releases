@@ -1,9 +1,9 @@
 {
-  "versionCode": 287,
-  "versionName": "1.9.7",
-  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v1.9.7/np-iptv-1.9.7.apk",
-  "sha256": "345d3daa6b5f665c7d7136153adcd2b80ec6aee3a3b6774a1cdd74c687392992",
-  "size": 1437906,
-  "notes": "Sortera filmer och serier på betyg eller släppår\nVälj land (SE, UK, Norden med flera)\nNya, tydliga laddningsanimationer i hela appen\nLättare att navigera i sportguiden\nMinispelaren går att stänga med fjärrkontrollen\nHittade sportkanaler finns kvar efter omstart",
+  "versionCode": 288,
+  "versionName": "1.9.8",
+  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v1.9.8/np-iptv-1.9.8.apk",
+  "sha256": "6ebf40efb6dbd640245c73b6b003e406887deb410432433ec8a8ff953343c1ec",
+  "size": 1447144,
+  "notes": "Nästa avsnitt: serien fortsätter av sig själv, genom alla säsonger. En ruta visas de sista 30 sekunderna (OK spelar nu, BACK avbryter)\nNy spelare: större text, renare knappar och knappen Nästa avsnitt\nSpola direkt med vänster och höger, håll inne för att spola snabbare. Upp går till tidslinjen\nInsomningstimer: 30, 60, 90 eller 120 minuter\nSäkerhetskopia: spara källor, favoriter och inställningar till mobilen och lägg in dem på en ny TV (Inställningar, Data)",
   "mandatory": false
 }
