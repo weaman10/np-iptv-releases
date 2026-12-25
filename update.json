@@ -1,9 +1,9 @@
 {
-  "versionCode": 289,
-  "versionName": "1.9.9",
-  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v1.9.9/np-iptv-1.9.9.apk",
-  "sha256": "6acb1e001c393dc604f85f71b6ec1bdcabe685b888ef29b936a88bc04d9b11bc",
-  "size": 1451565,
-  "notes": "Hostbyten fungerar i hela appen, även mitt i en film och i minispelaren.\nAppen byter aldrig host när du har gått ur den.\nLive-TV: länderna är mappar som du öppnar med OK.",
+  "versionCode": 290,
+  "versionName": "2.0.0",
+  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.0.0/np-iptv-2.0.0.apk",
+  "sha256": "3e4953b42d28766fb6b10a50052532dd721f49639e2dfabdd6cc5419b7582c6d",
+  "size": 1466379,
+  "notes": "Ny spelare: allt på en rad. Ett tryck växlar ljud, text, bild och timer direkt, håll OK för alla val\nFörra kanalen med ett tryck, upp och ner byter kanal\nUndertexter: hämta svensk text från OpenSubtitles och justera tiden\nTV:n ställer om till rätt bildfrekvens (50 Hz för svensk TV, 24 Hz för film)\nJämn ljudvolym på alla kanaler. Allt går att stänga av i Inställningar, Uppspelning",
   "mandatory": false
 }
