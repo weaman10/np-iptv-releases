@@ -1,9 +1,9 @@
 {
-  "versionCode": 294,
-  "versionName": "2.4.0",
-  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.4.0/np-iptv-2.4.0.apk",
-  "sha256": "50e7eff0250683bc84fd585c4cacb7baa9140935cc4a7703fbc1ca52759e3c82",
-  "size": 1487634,
-  "notes": "Flera kanaler samtidigt: 2 till 4 bilder på samma skärm\nLjudet följer den markerade bilden, OK ger stor bild, byt eller ta bort\nÖppna med rutknappen i spelaren eller i kanalmenyn (håll OK på en kanal)",
+  "versionCode": 295,
+  "versionName": "2.4.1",
+  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.4.1/np-iptv-2.4.1.apk",
+  "sha256": "9a4580b555290be6a55859cbbe58f89185207e13395d8d964df3dcead7df17e1",
+  "size": 1487601,
+  "notes": "Felrapporten har bara en Stäng-knapp.",
   "mandatory": false
 }
