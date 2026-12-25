@@ -1,9 +1,9 @@
 {
-  "versionCode": 296,
-  "versionName": "2.5.0",
-  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.5.0/np-iptv-2.5.0.apk",
-  "sha256": "8b6d5c67945a187f787e224f0a22903bf38112a85d8df2c648e22c1c85ccc636",
-  "size": 1492515,
-  "notes": "Hela appen är genomgången.\n• Sex nya färgteman som syns överallt, även i rutorna\n• Tydligare markering: ram betyder alltid att du står där\n• Favoriter, Fortsätt titta och senaste kanaler sparas per källa\n• Städningen slår inte längre ihop kanaler från olika länder\n• Spelaren: paus, återanslutning och val av ljud och text fungerar bättre\n• Sportguiden: färre felträffar mellan sporter och länder\n• Kanaltestet kan avbrytas och släpper kontots strömmar direkt\n• Barnlåset kräver PIN även för att stängas av\n• Att ta bort en källa måste bekräftas\n• Tangentbordet täcker inte längre rutorna, och många texter är rättade",
+  "versionCode": 297,
+  "versionName": "2.5.1",
+  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.5.1/np-iptv-2.5.1.apk",
+  "sha256": "5c5839632a4d023e94d6eb6d5901d0884463b35b5ca0919d10af373dd297f0ab",
+  "size": 1492755,
+  "notes": "Fortsätt titta fungerar även när du har bytt lösenord eller serveradress.\nMatcher som drar ut på tiden ligger kvar i sportguiden.",
   "mandatory": false
 }
