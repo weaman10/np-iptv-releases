@@ -1,9 +1,9 @@
 {
-  "versionCode": 299,
-  "versionName": "2.5.3",
-  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.5.3/np-iptv-2.5.3.apk",
-  "sha256": "c6ec9d864aabae6948e45597f2791cafbb0d4300fa26188951bde15f1704b201",
-  "size": 1493742,
-  "notes": "Nya brickor uppe till höger i spelaren: HDR10, HLG eller Dolby Vision, och Dolby/surroundljud, när strömmen anger det.",
+  "versionCode": 300,
+  "versionName": "2.6.0",
+  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.6.0/np-iptv-2.6.0.apk",
+  "sha256": "2ae4f755ab8b19867cff886e65c094ed0b14501da48d9edcf3f6ebd7cba93735",
+  "size": 1500499,
+  "notes": "Kanallistan läses in flera gånger snabbare. När du lägger till M3U eller Xtream ser du hur långt kanaler, filmer och serier har kommit och ungefär hur lång tid som är kvar – och du kan öppna appen medan resten laddas. Samma kanal fortsätter utan avbrott mellan lilla rutan och helskärm. Flera tryck på kanalbyte tappas inte. Smidigare bläddring i långa listor.",
   "mandatory": false
 }
