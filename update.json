@@ -1,9 +1,9 @@
 {
-  "versionCode": 298,
-  "versionName": "2.5.2",
-  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.5.2/np-iptv-2.5.2.apk",
-  "sha256": "306da6080509354fa4b7b2a79a274b8082214d299170ad1cf0d193fe7a0b5a46",
-  "size": 1493451,
-  "notes": "Spelaren: bara de vanliga knapparna syns, resten finns med namn under Mer.\nUpplösning, fps, Mbit/s och buffert är tillbaka som egna brickor uppe till höger.",
+  "versionCode": 299,
+  "versionName": "2.5.3",
+  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.5.3/np-iptv-2.5.3.apk",
+  "sha256": "c6ec9d864aabae6948e45597f2791cafbb0d4300fa26188951bde15f1704b201",
+  "size": 1493742,
+  "notes": "Nya brickor uppe till höger i spelaren: HDR10, HLG eller Dolby Vision, och Dolby/surroundljud, när strömmen anger det.",
   "mandatory": false
 }
