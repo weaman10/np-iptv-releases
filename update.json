@@ -1,9 +1,10 @@
 {
-  "versionCode": 307,
-  "versionName": "2.10.0",
-  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.10.0/np-iptv-2.10.0.apk",
-  "sha256": "77aeaefaa3f01f27e2759b3f3c01fe26de76952d4ab81d6c7b83ba3ce7d4505d",
-  "size": 1522167,
-  "notes": "Fixar att TV:n varnar för fullt minne: appen sparar mindre video, lämnar alltid 1 GB ledigt och städar bort gamla rester vid start. Fotboll via sportguiden visar matchens verkliga tid och hur långt efter din kanal ligger (Mer > Mät fördröjning).",
+  "versionCode": 308,
+  "versionName": "2.11.0",
+  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.11.0/np-iptv-2.11.0.apk",
+  "sha256": "0cd0ddafa8e08ad276cf577aad842ee55c2bf9ed7866aeb1eca28f5c025c0d8b",
+  "size": 1541633,
+  "notes": "Appen finns nu på engelska och svenska. Byt under Inställningar > Utseende.\nFilmer och serier: grupperna ligger i mappar per land. Topplistor och grupper utan land ligger kvar överst.\nLive-TV: alla soccer-grupper i en egen mapp.\nEndast ping hittar långsamma och tomma kanaler igen.",
+  "notes_en": "The app is now in English and Swedish. Choose under Settings > Appearance.\nMovies and series: groups are folded by country. Top lists and groups without a country stay at the top.\nLive TV: all soccer groups in one folder.\nPing only finds slow and empty channels again.",
   "mandatory": false
 }
