@@ -1,9 +1,9 @@
 {
-  "versionCode": 306,
-  "versionName": "2.9.0",
-  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.9.0/np-iptv-2.9.0.apk",
-  "sha256": "9753948d6e8991a8ec0fde22f8468edbf46f6ab7a24dc2d21f93165cb9c735ea",
-  "size": 1518048,
-  "notes": "Knapparna i spelaren visar alla val i en lista, språk och host syns direkt. Egen proxy (HTTP/SOCKS5). En film visas en gång med val av version, filmserier samlade. Utseende på undertexter. Kanalnummer på fjärren. Endast ping i kanaltestet. Notis när uppdatering finns. Kanalstädningen är av från början. Mindre ruta för nästa avsnitt.",
+  "versionCode": 307,
+  "versionName": "2.10.0",
+  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.10.0/np-iptv-2.10.0.apk",
+  "sha256": "77aeaefaa3f01f27e2759b3f3c01fe26de76952d4ab81d6c7b83ba3ce7d4505d",
+  "size": 1522167,
+  "notes": "Fixar att TV:n varnar för fullt minne: appen sparar mindre video, lämnar alltid 1 GB ledigt och städar bort gamla rester vid start. Fotboll via sportguiden visar matchens verkliga tid och hur långt efter din kanal ligger (Mer > Mät fördröjning).",
   "mandatory": false
 }
