@@ -1,9 +1,9 @@
 {
-  "versionCode": 297,
-  "versionName": "2.5.1",
-  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.5.1/np-iptv-2.5.1.apk",
-  "sha256": "5c5839632a4d023e94d6eb6d5901d0884463b35b5ca0919d10af373dd297f0ab",
-  "size": 1492755,
-  "notes": "Fortsätt titta fungerar även när du har bytt lösenord eller serveradress.\nMatcher som drar ut på tiden ligger kvar i sportguiden.",
+  "versionCode": 298,
+  "versionName": "2.5.2",
+  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.5.2/np-iptv-2.5.2.apk",
+  "sha256": "306da6080509354fa4b7b2a79a274b8082214d299170ad1cf0d193fe7a0b5a46",
+  "size": 1493451,
+  "notes": "Spelaren: bara de vanliga knapparna syns, resten finns med namn under Mer.\nUpplösning, fps, Mbit/s och buffert är tillbaka som egna brickor uppe till höger.",
   "mandatory": false
 }
