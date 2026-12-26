@@ -1,9 +1,9 @@
 {
-  "versionCode": 301,
-  "versionName": "2.6.1",
-  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.6.1/np-iptv-2.6.1.apk",
-  "sha256": "dbad20fd7a499a3a9d983b471c4f6490cbaf32d4c7967982a53411eaf32176df",
-  "size": 1500564,
-  "notes": "Buggfixar: sportguiden kunde krascha eller stå tom, favoriter blandades mellan källor, kanallistan raderades vid lösenordsbyte, säkrare kanaltest och återanslutning",
+  "versionCode": 302,
+  "versionName": "2.7.0",
+  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.7.0/np-iptv-2.7.0.apk",
+  "sha256": "c0ae4564c82cbd57f239acf370ffe0c249c0a3b05eae9cb9770c7c3749c8b474",
+  "size": 1502226,
+  "notes": "Sportguiden visar kanalerna nästan direkt och minns dem till nästa gång. Svenska kanaler först, sedan brittiska, med bäst bild överst. Film och Serier: markeringen stannar på gruppen, och sökfältet går alltid att nå",
   "mandatory": false
 }
