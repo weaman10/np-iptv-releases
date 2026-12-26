@@ -1,9 +1,9 @@
 {
-  "versionCode": 300,
-  "versionName": "2.6.0",
-  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.6.0/np-iptv-2.6.0.apk",
-  "sha256": "2ae4f755ab8b19867cff886e65c094ed0b14501da48d9edcf3f6ebd7cba93735",
-  "size": 1500499,
-  "notes": "Kanallistan läses in flera gånger snabbare. När du lägger till M3U eller Xtream ser du hur långt kanaler, filmer och serier har kommit och ungefär hur lång tid som är kvar – och du kan öppna appen medan resten laddas. Samma kanal fortsätter utan avbrott mellan lilla rutan och helskärm. Flera tryck på kanalbyte tappas inte. Smidigare bläddring i långa listor.",
+  "versionCode": 301,
+  "versionName": "2.6.1",
+  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.6.1/np-iptv-2.6.1.apk",
+  "sha256": "dbad20fd7a499a3a9d983b471c4f6490cbaf32d4c7967982a53411eaf32176df",
+  "size": 1500564,
+  "notes": "Buggfixar: sportguiden kunde krascha eller stå tom, favoriter blandades mellan källor, kanallistan raderades vid lösenordsbyte, säkrare kanaltest och återanslutning",
   "mandatory": false
 }
