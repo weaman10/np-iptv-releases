@@ -1,9 +1,9 @@
 {
-  "versionCode": 303,
-  "versionName": "2.8.0",
-  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.8.0/np-iptv-2.8.0.apk",
-  "sha256": "f02bb4bd266ca2f642660406766b545fe72e9800bc19ce3d818c2e68421b0f53",
-  "size": 1503498,
-  "notes": "Sportguiden laddas i bakgrunden när appen startar. Kanalerna rangordnas efter den verkliga bildkvaliteten när en kanal har spelats, inte bara efter namnet. Rättat: tomma listor med väldigt många grupper, och Återställ allt tömmer nu även kanallistan.",
+  "versionCode": 304,
+  "versionName": "2.8.1",
+  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.8.1/np-iptv-2.8.1.apk",
+  "sha256": "6db7bf3d19fca46eaacbbfe3269a0ef32923806836ad5aeec5f3d4893a989d9d",
+  "size": 1503587,
+  "notes": "Uppmätt bildkvalitet gäller i 12 timmar, eftersom kanaler kan byta kvalitet från dag till dag. Från 2.8.0: sportguiden laddas i bakgrunden när appen startar.",
   "mandatory": false
 }
