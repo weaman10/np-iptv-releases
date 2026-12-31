@@ -1,11 +1,11 @@
 {
-  "versionCode": 311,
-  "versionName": "2.13.0",
-  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.13.0/np-iptv-2.13.0.apk",
-  "sha256": "ad8d39e9d195d1966282db6e75f62176950d2f9426f5d2bc653647780a160b00",
-  "size": 1572735,
-  "notes": "Sportguiden: välj vilket lands kanaler som visas först med nya knappen LAND. Automatiskt följer språket: polska ger polska kanaler först.\nGuiden förstår nu polska lag- och landsnamn i tablåerna.",
-  "notes_en": "Sports guide: choose which country's channels are listed first with the new COUNTRY button. Automatic follows the language: Polish gives Polish channels first.\nThe guide now understands Polish team and country names in the TV schedules.",
-  "notes_pl": "Sport w TV: nowy przycisk KRAJ pozwala wybrać, z którego kraju kanały mają być pokazywane jako pierwsze. Automatycznie decyduje język: po polsku najpierw są polskie kanały.\nAplikacja rozumie teraz polskie nazwy drużyn i krajów w programie TV.",
+  "versionCode": 312,
+  "versionName": "2.14.0",
+  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.14.0/np-iptv-2.14.0.apk",
+  "sha256": "5fb7a7f7c63cea706dc7ab2e95b75ecf17c3563c5628616c0ade4960c89fcc45",
+  "size": 1576174,
+  "notes": "Film och avsnitt buffras nu utan avbrott och skrivs inte längre till lagringen medan du tittar.\nSerier: knappen Fortsätt S1 E8, och avsnittslistan följer med när du går tillbaka från spelaren.\nHoppa över intro: markera det en gång under Mer → Intro och eftertexter, så gäller det hela serien. Markera även eftertexterna så startar nästa avsnitt direkt.",
+  "notes_en": "Movies and episodes buffer without breaks and are no longer written to storage while playing.\nSeries: a Continue S1 E8 button, and the episode list follows along when you go back from the player.\nSkip intro: mark once under More → Intro and credits, it applies to the whole series. Mark the credits too and the next episode starts right away.",
+  "notes_pl": "Filmy i odcinki buforują się bez przerw i nie są już zapisywane w pamięci podczas odtwarzania.\nSeriale: przycisk Kontynuuj S1 E8, a lista odcinków pokazuje właściwy odcinek po powrocie z odtwarzacza.\nPomijanie czołówki: zaznacz ją raz w menu Więcej → Czołówka i napisy końcowe, a zadziała w całym serialu. Zaznacz też napisy końcowe, a następny odcinek ruszy od razu.",
   "mandatory": false
 }
