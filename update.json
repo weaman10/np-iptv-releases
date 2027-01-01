@@ -1,11 +1,11 @@
 {
-  "versionCode": 312,
-  "versionName": "2.14.0",
-  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.14.0/np-iptv-2.14.0.apk",
-  "sha256": "5fb7a7f7c63cea706dc7ab2e95b75ecf17c3563c5628616c0ade4960c89fcc45",
-  "size": 1576174,
-  "notes": "Film och avsnitt buffras nu utan avbrott och skrivs inte längre till lagringen medan du tittar.\nSerier: knappen Fortsätt S1 E8, och avsnittslistan följer med när du går tillbaka från spelaren.\nHoppa över intro: markera det en gång under Mer → Intro och eftertexter, så gäller det hela serien. Markera även eftertexterna så startar nästa avsnitt direkt.",
-  "notes_en": "Movies and episodes buffer without breaks and are no longer written to storage while playing.\nSeries: a Continue S1 E8 button, and the episode list follows along when you go back from the player.\nSkip intro: mark once under More → Intro and credits, it applies to the whole series. Mark the credits too and the next episode starts right away.",
-  "notes_pl": "Filmy i odcinki buforują się bez przerw i nie są już zapisywane w pamięci podczas odtwarzania.\nSeriale: przycisk Kontynuuj S1 E8, a lista odcinków pokazuje właściwy odcinek po powrocie z odtwarzacza.\nPomijanie czołówki: zaznacz ją raz w menu Więcej → Czołówka i napisy końcowe, a zadziała w całym serialu. Zaznacz też napisy końcowe, a następny odcinek ruszy od razu.",
+  "versionCode": 313,
+  "versionName": "2.15.0",
+  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.15.0/np-iptv-2.15.0.apk",
+  "sha256": "4f6c5116561aaafd4e7f7821e020141dedf2898cd79194774383f8ad496afd9c",
+  "size": 1576508,
+  "notes": "Under Mer → Intro och eftertexter kan du nu slå på: hoppa över intro automatiskt, och starta nästa avsnitt direkt vid eftertexterna.\nNär ett nytt avsnitt börjar med intro är knappen Hoppa över intro markerad direkt.",
+  "notes_en": "Under More → Intro and credits you can now turn on: skip the intro automatically, and start the next episode as soon as the credits start.\nWhen a new episode opens on its intro, the Skip intro button is selected right away.",
+  "notes_pl": "W menu Więcej → Czołówka i napisy końcowe możesz teraz włączyć automatyczne pomijanie czołówki oraz uruchamianie następnego odcinka zaraz po rozpoczęciu napisów końcowych.\nGdy nowy odcinek zaczyna się od czołówki, przycisk Pomiń czołówkę jest od razu zaznaczony.",
   "mandatory": false
 }
