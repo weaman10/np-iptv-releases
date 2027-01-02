@@ -1,11 +1,11 @@
 {
-  "versionCode": 313,
-  "versionName": "2.15.0",
-  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.15.0/np-iptv-2.15.0.apk",
-  "sha256": "4f6c5116561aaafd4e7f7821e020141dedf2898cd79194774383f8ad496afd9c",
-  "size": 1576508,
-  "notes": "Under Mer → Intro och eftertexter kan du nu slå på: hoppa över intro automatiskt, och starta nästa avsnitt direkt vid eftertexterna.\nNär ett nytt avsnitt börjar med intro är knappen Hoppa över intro markerad direkt.",
-  "notes_en": "Under More → Intro and credits you can now turn on: skip the intro automatically, and start the next episode as soon as the credits start.\nWhen a new episode opens on its intro, the Skip intro button is selected right away.",
-  "notes_pl": "W menu Więcej → Czołówka i napisy końcowe możesz teraz włączyć automatyczne pomijanie czołówki oraz uruchamianie następnego odcinka zaraz po rozpoczęciu napisów końcowych.\nGdy nowy odcinek zaczyna się od czołówki, przycisk Pomiń czołówkę jest od razu zaznaczony.",
+  "versionCode": 314,
+  "versionName": "2.16.0",
+  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.16.0/np-iptv-2.16.0.apk",
+  "sha256": "82c72a0ce6a80ff43672ee36124b144df0a19bdfb1ccb37c87bc82df3b4df0fb",
+  "size": 1913362,
+  "notes": "- Ny ikon och ny bild på TV:ns startskärm\n- Ny startbild medan appen startar",
+  "notes_en": "- New app icon and TV banner\n- New picture while the app starts",
+  "notes_pl": "- Nowa ikona aplikacji i baner na TV\n- Nowy obraz podczas uruchamiania aplikacji",
   "mandatory": false
 }
