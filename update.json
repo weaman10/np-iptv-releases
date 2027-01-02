@@ -1,11 +1,11 @@
 {
-  "versionCode": 316,
-  "versionName": "2.17.0",
-  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.17.0/np-iptv-2.17.0.apk",
-  "sha256": "72228160bf1b6fdef6835d6b6d761595af25dfbd3f4f1ec8e9deacda470781c5",
-  "size": 2180108,
-  "notes": "- Sportguiden: varje sport har en egen bild, på flikarna och på matcherna",
-  "notes_en": "- Sports guide: every sport has its own picture, on the tabs and on the matches",
-  "notes_pl": "- Przewodnik sportowy: każdy sport ma własny obrazek, na zakładkach i przy meczach",
+  "versionCode": 317,
+  "versionName": "2.17.1",
+  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.17.1/np-iptv-2.17.1.apk",
+  "sha256": "c14f5c7298c3e35364215e5c1cfea4c2db75ad04e2cbd48f2974af7598234e4d",
+  "size": 1933262,
+  "notes": "- Sportguiden: nya, enklare sportikoner i en färg, skarpa i alla storlekar",
+  "notes_en": "- Sports guide: new, cleaner sport icons in one colour, sharp at every size",
+  "notes_pl": "- Przewodnik sportowy: nowe, prostsze ikony sportów w jednym kolorze, ostre w każdym rozmiarze",
   "mandatory": false
 }
