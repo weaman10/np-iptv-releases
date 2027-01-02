@@ -1,11 +1,11 @@
 {
-  "versionCode": 315,
-  "versionName": "2.16.1",
-  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.16.1/np-iptv-2.16.1.apk",
-  "sha256": "1cc4afcae81e37c5b8b226680d0e007f7f904e42134bde76c14204970054d041",
-  "size": 1913615,
-  "notes": "- Grupperna döljs när du går tillbaka till huvudmenyn\n- Kanaltest: fjärren stannar i menyn medan testet kör",
-  "notes_en": "- The groups are hidden while the menu is open\n- Channel test: the remote stays in the menu while the test is running",
-  "notes_pl": "- Grupy są ukryte, gdy menu jest otwarte\n- Test kanałów: pilot pozostaje w menu, gdy test trwa",
+  "versionCode": 316,
+  "versionName": "2.17.0",
+  "apk": "https://github.com/weaman10/np-iptv-releases/releases/download/v2.17.0/np-iptv-2.17.0.apk",
+  "sha256": "72228160bf1b6fdef6835d6b6d761595af25dfbd3f4f1ec8e9deacda470781c5",
+  "size": 2180108,
+  "notes": "- Sportguiden: varje sport har en egen bild, på flikarna och på matcherna",
+  "notes_en": "- Sports guide: every sport has its own picture, on the tabs and on the matches",
+  "notes_pl": "- Przewodnik sportowy: każdy sport ma własny obrazek, na zakładkach i przy meczach",
   "mandatory": false
 }
